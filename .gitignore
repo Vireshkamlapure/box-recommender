@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+env/
+.env
+
+# Django
+*.log
+db.sqlite3
+local_settings.py
+
+# OS generated files
+.DS_Store
+Thumbs.db
